@@ -41,7 +41,7 @@ h1 span { color: #d16f8a; font-style: italic; }
 .music-copy span { color: #a27680; font-size: 10px; }
 .choose-song, .play-button { border: 0; cursor: pointer; display: grid; place-items: center; }
 .choose-song { width: 31px; height: 31px; border-radius: 50%; background: #f8e7ec; color: var(--rose); font-size: 18px; }
-.play-button { width: 38px; height: 38px; border-radius: 50%; color: white; background: var(--pink-deep); font-size: 13px; padding-left: 3px; }
+.play-button { width: 38px; height: 38px; border-radius: 50%; color: white; background: var(--pink-deep); font-size: 13px; padding-left: 2px; }
 .play-button:disabled { opacity: .4; cursor: not-allowed; }
 .music-hint { margin: 12px 0 0; color: #9d7580; font-size: 10px; }
 .scroll-cue { display: flex; flex-direction: column; align-items: center; gap: 7px; margin-top: auto; padding-top: 40px; text-decoration: none; color: var(--pink-deep); font-size: 9px; letter-spacing: .18em; font-weight: 800; }
@@ -70,3 +70,14 @@ h1 span { color: #d16f8a; font-style: italic; }
 @keyframes bob { 50% { transform: translateY(5px); } }
 @media (min-width: 650px) { .hero { min-height: 780px; padding-top: 38px; }.letter-section { padding: 55px 36px 65px; }.letter-body { font-size: 16px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; } }
+
+/* Hidden YouTube player (keeps the song playing without showing the video) */
+.yt-holder { position: fixed; bottom: 0; right: 0; width: 200px; height: 200px; opacity: 0; pointer-events: none; z-index: -1; overflow: hidden; }
+.yt-holder iframe { width: 200px; height: 200px; }
+
+/* Icons (replace emoji, use the site colors) */
+.hanger i svg { width: 1em; height: 1em; display: block; }
+.music-icon svg { width: 20px; height: 20px; display: block; }
+.play-button svg { width: 15px; height: 15px; display: block; }
+.letter-stamp svg { width: 21px; height: 21px; display: block; }
+.snow-icon { width: 1em; height: 1em; display: inline-block; vertical-align: -.15em; }
