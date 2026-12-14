@@ -32,11 +32,11 @@
       </div>
 
       <div class="hanging-decor" aria-hidden="true">
-        <span class="hanger hanger-one"><i>🎁</i></span>
-        <span class="hanger hanger-two"><i>⭐</i></span>
-        <span class="hanger hanger-three"><i>🎄</i></span>
-        <span class="hanger hanger-four"><i>⭐</i></span>
-        <span class="hanger hanger-five"><i>🎁</i></span>
+        <span class="hanger hanger-one"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1" fill="#8f354e"/><rect x="4.5" y="12" width="15" height="9" rx="1.5" fill="#bd536f"/><rect x="11" y="8" width="2" height="13" fill="#fffaf3"/><path d="M12 8C8 8 6.5 5.5 8 4.2 9.6 2.9 12 5.2 12 8Z" fill="#f4cbd8"/><path d="M12 8c4 0 5.500-2.500 4-3.800C14.400 2.900 12 5.200 12 8Z" fill="#f4cbd8"/></svg></i></span>
+        <span class="hanger hanger-two"><i><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.900,8.600 22,9.300 16.600,14 18.200,21 12,17.300 5.800,21 7.400,14 2,9.300 9.100,8.600" fill="#d6a64e" stroke="#fffaf3" stroke-width="1" stroke-linejoin="round"/></svg></i></span>
+        <span class="hanger hanger-three"><i><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 18,10 15.500,10 20,17 14,17 14,21.500 10,21.500 10,17 4,17 8.500,10 6,10" fill="#74866a" stroke="#fffaf3" stroke-width=".8" stroke-linejoin="round"/><circle cx="10" cy="12.500" r="1" fill="#f4cbd8"/><circle cx="14.500" cy="14.500" r="1" fill="#f4cbd8"/><circle cx="12" cy="7.500" r="1" fill="#d6a64e"/></svg></i></span>
+        <span class="hanger hanger-four"><i><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.900,8.600 22,9.300 16.600,14 18.200,21 12,17.300 5.800,21 7.400,14 2,9.300 9.100,8.600" fill="#d6a64e" stroke="#fffaf3" stroke-width="1" stroke-linejoin="round"/></svg></i></span>
+        <span class="hanger hanger-five"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1" fill="#8f354e"/><rect x="4.5" y="12" width="15" height="9" rx="1.5" fill="#bd536f"/><rect x="11" y="8" width="2" height="13" fill="#fffaf3"/><path d="M12 8C8 8 6.5 5.5 8 4.2 9.6 2.9 12 5.2 12 8Z" fill="#f4cbd8"/><path d="M12 8c4 0 5.500-2.500 4-3.800C14.400 2.900 12 5.200 12 8Z" fill="#f4cbd8"/></svg></i></span>
       </div>
 
       <p class="eyebrow">TO PONPON CHAVEZ GANDA</p>
@@ -51,7 +51,7 @@
       <!-- MUSIC PLAYER -->
       <div class="music-card">
 
-        <div class="music-icon" aria-hidden="true">♫</div>
+        <div class="music-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.500" cy="18" r="2.500" fill="currentColor"/><circle cx="16.500" cy="16" r="2.500" fill="currentColor"/></svg></div>
 
         <div class="music-copy">
           <strong id="track-title">Alas Dose</strong>
@@ -77,10 +77,15 @@
           type="button"
           aria-label="Play music"
           disabled
-        >▶</button>
+        ><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.500v15l12.500-7.500z"/></svg></button>
 
         <audio id="christmas-audio" preload="none"></audio>
 
+      </div>
+
+      <!-- Hidden YouTube player (used when the song link is a YouTube link) -->
+      <div class="yt-holder" aria-hidden="true">
+        <div id="yt-player"></div>
       </div>
 
       <p class="music-hint">
@@ -115,7 +120,7 @@
 
         <article class="letter-paper">
 
-          <div class="letter-stamp" aria-hidden="true">❄</div>
+          <div class="letter-stamp" aria-hidden="true"><svg class="snow-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M4.200 7.500l15.600 9M19.800 7.500l-15.600 9M9.500 4.800L12 7l2.500-2.200M9.500 19.200L12 17l2.500 2.200"/></svg></div>
 
           <!-- GREETING PLACEHOLDER -->
           <p class="salutation" id="salutation">
@@ -157,7 +162,7 @@ Thank you, Ponpon for the hugs, the kisses, the gifts, the care, the considerati
           </p>
 
           <div class="letter-bottom" aria-hidden="true">
-            ✿ &nbsp; ❄ &nbsp; ✿
+            ✿ &nbsp; <svg class="snow-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M4.200 7.500l15.600 9M19.800 7.500l-15.600 9M9.500 4.800L12 7l2.500-2.200M9.500 19.200L12 17l2.500 2.200"/></svg> &nbsp; ✿
           </div>
 
         </article>
