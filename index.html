@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8dce5">
+  <meta name="description" content="A little pink Christmas greeting, made with love.">
+  <title>Pink Christmas — A Little Holiday Note</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <main class="page-shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="top-note"><span class="tiny-star">✦</span> A LITTLE CHRISTMAS MAGIC <span class="tiny-star">✦</span></div>
+      <div class="hanging-decor" aria-hidden="true">
+        <span class="hanger hanger-one"><i>🎁</i></span>
+        <span class="hanger hanger-two"><i>⭐</i></span>
+        <span class="hanger hanger-three"><i>🎄</i></span>
+        <span class="hanger hanger-four"><i>⭐</i></span>
+        <span class="hanger hanger-five"><i>🎁</i></span>
+      </div>
+      <p class="eyebrow">A season full of wonder</p>
+      <h1 id="page-title">Merry<br><span>Christmas</span></h1>
+      <p class="subtitle">a little note, wrapped in pink</p>
+
+      <div class="music-card">
+        <div class="music-icon" aria-hidden="true">♫</div>
+        <div class="music-copy">
+          <strong id="track-title">A Christmas melody</strong>
+          <span id="track-status">Choose a song to play</span>
+        </div>
+        <label class="choose-song" for="music-file" title="Choose an audio file">♪</label>
+        <input id="music-file" type="file" accept="audio/*" hidden>
+        <button class="play-button" id="play-button" type="button" aria-label="Play music" disabled>▶</button>
+        <audio id="christmas-audio" preload="none"></audio>
+      </div>
+      <p class="music-hint">Add your own Christmas song with the music button ♡</p>
+      <a class="scroll-cue" href="#letter"><span>SCROLL TO OPEN YOUR LETTER</span><b>↓</b></a>
+      <div class="corner-sparkle sparkle-a">✧</div>
+      <div class="corner-sparkle sparkle-b">✦</div>
+      <div class="corner-sparkle sparkle-c">✧</div>
+      <div class="corner-sparkle sparkle-d">✦</div>
+    </section>
+
+    <section class="letter-section" id="letter" aria-label="Christmas letter">
+      <div class="letter-frame">
+        <div class="frame-top">❧ &nbsp; A CHRISTMAS LETTER &nbsp; ❧</div>
+        <article class="letter-paper">
+          <div class="letter-stamp" aria-hidden="true">❄</div>
+          <p class="salutation" id="salutation">My dearest,</p>
+          <div class="letter-body" id="letter-body">
+            <p>As the year comes to a close, I wanted to send you a little reminder of how special you are. I hope this Christmas brings you the kind of happiness that stays long after the decorations are put away.</p>
+            <p>Thank you for every laugh, every kind moment, and all the memories we've made. Even the simplest moments become something beautiful when they're shared with someone like you.</p>
+            <p>May your days be cozy, your heart feel light, and your holidays be filled with warmth, good food, and people who make you feel at home.</p>
+            <p>Here's to a new year filled with gentle beginnings, exciting adventures, and countless reasons to smile.</p>
+          </div>
+          <p class="closing">With all my love,</p>
+          <p class="signature" id="signature">Your favorite person ♡</p>
+          <div class="letter-bottom" aria-hidden="true">✿ &nbsp; ❄ &nbsp; ✿</div>
+        </article>
+        <div class="frame-bottom">MADE WITH LOVE, JUST FOR YOU <span>♡</span></div>
+      </div>
+      <p class="footer-note">May your Christmas be as lovely as you are. <span>♡</span></p>
+    </section>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>
